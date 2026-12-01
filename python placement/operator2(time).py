@@ -1,0 +1,8 @@
+total_sec=int(input("enter the seconds:"))
+hours=(total_sec//3600)
+remaining_sec=(total_sec%3600)
+minute=(remaining_sec//60)
+sec=(remaining_sec%60)
+print("hours=",hours)
+print("minutes=",minute)
+print("seconds=",sec)
